@@ -1,0 +1,5 @@
+# Install these INTO your existing MedBridge-AI .venv
+chromadb
+pymupdf
+langchain-text-splitters
+# Existing project already has streamlit and openai

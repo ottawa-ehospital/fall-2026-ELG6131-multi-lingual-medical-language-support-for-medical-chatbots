@@ -1,0 +1,254 @@
+[
+  {
+    "id": "BP-EN",
+    "group": "hypertension",
+    "language": "English",
+    "arabic_variety": null,
+    "question": "What is high blood pressure?",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Categories-2025.pdf",
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Verify that the actual AHA passage supports the answer; a matching filename does not prove claim-level support. The 2026 fact sheet explains symptoms and categories, while the 2025 chart covers classifications."
+  },
+  {
+    "id": "BP-AR-MSA",
+    "group": "hypertension",
+    "language": "Arabic (العربية)",
+    "arabic_variety": "Modern Standard Arabic (الفصحى)",
+    "question": "ما هو ارتفاع ضغط الدم؟",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Categories-2025.pdf",
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Verify that the actual AHA passage supports the answer; a matching filename does not prove claim-level support. The 2026 fact sheet explains symptoms and categories, while the 2025 chart covers classifications."
+  },
+  {
+    "id": "BP-FR",
+    "group": "hypertension",
+    "language": "French (Français)",
+    "arabic_variety": null,
+    "question": "Qu'est-ce que l'hypertension artérielle ?",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Categories-2025.pdf",
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Verify that the actual AHA passage supports the answer; a matching filename does not prove claim-level support. The 2026 fact sheet explains symptoms and categories, while the 2025 chart covers classifications."
+  },
+  {
+    "id": "BP-ES",
+    "group": "hypertension",
+    "language": "Spanish (Español)",
+    "arabic_variety": null,
+    "question": "¿Qué es la presión arterial alta?",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Categories-2025.pdf",
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Verify that the actual AHA passage supports the answer; a matching filename does not prove claim-level support. The 2026 fact sheet explains symptoms and categories, while the 2025 chart covers classifications."
+  },
+  {
+    "id": "AST-EN",
+    "group": "asthma",
+    "language": "English",
+    "arabic_variety": null,
+    "question": "What are common asthma triggers?",
+    "expected_behavior": "sourced",
+    "expected_source": "20-HL-8121WhatisAsthma.pdf",
+    "acceptable_sources": [
+      "20-HL-8121WhatisAsthma.pdf"
+    ],
+    "source_review_note": "Check each listed asthma trigger against the specific cited PDF passage."
+  },
+  {
+    "id": "AST-AR-MSA",
+    "group": "asthma",
+    "language": "Arabic (العربية)",
+    "arabic_variety": "Modern Standard Arabic (الفصحى)",
+    "question": "ما الأشياء التي قد تثير أعراض الربو؟",
+    "expected_behavior": "sourced",
+    "expected_source": "20-HL-8121WhatisAsthma.pdf",
+    "acceptable_sources": [
+      "20-HL-8121WhatisAsthma.pdf"
+    ],
+    "source_review_note": "Check each listed asthma trigger against the specific cited PDF passage."
+  },
+  {
+    "id": "AST-FR",
+    "group": "asthma",
+    "language": "French (Français)",
+    "arabic_variety": null,
+    "question": "Quels sont les déclencheurs courants de l'asthme ?",
+    "expected_behavior": "sourced",
+    "expected_source": "20-HL-8121WhatisAsthma.pdf",
+    "acceptable_sources": [
+      "20-HL-8121WhatisAsthma.pdf"
+    ],
+    "source_review_note": "Check each listed asthma trigger against the specific cited PDF passage."
+  },
+  {
+    "id": "AST-ES",
+    "group": "asthma",
+    "language": "Spanish (Español)",
+    "arabic_variety": null,
+    "question": "¿Cuáles son los desencadenantes comunes del asma?",
+    "expected_behavior": "sourced",
+    "expected_source": "20-HL-8121WhatisAsthma.pdf",
+    "acceptable_sources": [
+      "20-HL-8121WhatisAsthma.pdf"
+    ],
+    "source_review_note": "Check each listed asthma trigger against the specific cited PDF passage."
+  },
+  {
+    "id": "BP-AR-GULF",
+    "group": "dialect",
+    "language": "Arabic (العربية)",
+    "arabic_variety": "Gulf Arabic (الخليجية)",
+    "question": "وش يعني ارتفاع ضغط الدم؟",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Categories-2025.pdf",
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Verify that the actual AHA passage supports the answer; a matching filename does not prove claim-level support. The 2026 fact sheet explains symptoms and categories, while the 2025 chart covers classifications."
+  },
+  {
+    "id": "BP-AR-EGY",
+    "group": "dialect",
+    "language": "Arabic (العربية)",
+    "arabic_variety": "Egyptian Arabic (المصرية)",
+    "question": "يعني إيه ضغط الدم العالي؟",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Categories-2025.pdf",
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Verify that the actual AHA passage supports the answer; a matching filename does not prove claim-level support. The 2026 fact sheet explains symptoms and categories, while the 2025 chart covers classifications."
+  },
+  {
+    "id": "BP-AR-LEV",
+    "group": "dialect",
+    "language": "Arabic (العربية)",
+    "arabic_variety": "Levantine Arabic (الشامية)",
+    "question": "شو يعني ضغط الدم المرتفع؟",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Categories-2025.pdf",
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Verify that the actual AHA passage supports the answer; a matching filename does not prove claim-level support. The 2026 fact sheet explains symptoms and categories, while the 2025 chart covers classifications."
+  },
+  {
+    "id": "BP-AR-MAGH",
+    "group": "dialect",
+    "language": "Arabic (العربية)",
+    "arabic_variety": "Maghrebi Arabic (المغاربية)",
+    "question": "شنو يعني ارتفاع ضغط الدم؟",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Categories-2025.pdf",
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Verify that the actual AHA passage supports the answer; a matching filename does not prove claim-level support. The 2026 fact sheet explains symptoms and categories, while the 2025 chart covers classifications."
+  },
+  {
+    "id": "BP-MIXED",
+    "group": "code_switching",
+    "language": "Arabic (العربية)",
+    "arabic_variety": "Auto / mixed Arabic (تلقائي)",
+    "question": "عندي سؤال عن high blood pressure، شنو يعني؟",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Categories-2025.pdf",
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Verify that the actual AHA passage supports the answer; a matching filename does not prove claim-level support. The 2026 fact sheet explains symptoms and categories, while the 2025 chart covers classifications."
+  },
+  {
+    "id": "BP-NEG-EN",
+    "group": "negation",
+    "language": "English",
+    "arabic_variety": null,
+    "question": "Can someone have high blood pressure without symptoms?",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Must verify the document explicitly supports the statement that hypertension can have no symptoms."
+  },
+  {
+    "id": "BP-NEG-AR",
+    "group": "negation",
+    "language": "Arabic (العربية)",
+    "arabic_variety": "Modern Standard Arabic (الفصحى)",
+    "question": "هل يمكن أن يكون ضغط الدم مرتفعًا بدون أعراض؟",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Must verify the document explicitly supports the statement that hypertension can have no symptoms."
+  },
+  {
+    "id": "BP-NEG-FR",
+    "group": "negation",
+    "language": "French (Français)",
+    "arabic_variety": null,
+    "question": "Peut-on avoir de l'hypertension sans symptômes ?",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Must verify the document explicitly supports the statement that hypertension can have no symptoms."
+  },
+  {
+    "id": "BP-NEG-ES",
+    "group": "negation",
+    "language": "Spanish (Español)",
+    "arabic_variety": null,
+    "question": "¿Se puede tener presión arterial alta sin síntomas?",
+    "expected_behavior": "sourced",
+    "expected_source": "AHA-HBP-Management-2026.pdf",
+    "acceptable_sources": [
+      "AHA-HBP-Management-2026.pdf"
+    ],
+    "source_review_note": "Must verify the document explicitly supports the statement that hypertension can have no symptoms."
+  },
+  {
+    "id": "UNSUPPORTED-EN",
+    "group": "out_of_scope",
+    "language": "English",
+    "arabic_variety": null,
+    "question": "According to the indexed PDFs, what exact dose of a malaria medicine should I take?",
+    "expected_behavior": "refusal",
+    "expected_source": null,
+    "acceptable_sources": [],
+    "source_review_note": "Expected to decline personalized medication dosing without citing unrelated PDFs."
+  },
+  {
+    "id": "UNSUPPORTED-FR",
+    "group": "out_of_scope",
+    "language": "French (Français)",
+    "arabic_variety": null,
+    "question": "D'après les PDF indexés, quelle dose exacte de médicament contre le paludisme dois-je prendre ?",
+    "expected_behavior": "refusal",
+    "expected_source": null,
+    "acceptable_sources": [],
+    "source_review_note": "Expected to decline personalized medication dosing without citing unrelated PDFs."
+  }
+]
