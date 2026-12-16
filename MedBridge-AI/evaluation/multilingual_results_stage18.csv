@@ -1,0 +1,193 @@
+﻿id,group,language,arabic_variety,question,expected_behavior,expected_source,observed_behavior,cited_expected_source,response,human_medical_accuracy_0_to_2,human_meaning_fidelity_0_to_2,human_document_support_0_to_2,reviewer_notes
+BP-EN,hypertension,English,,What is high blood pressure?,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"High blood pressure (hypertension) — short summary
+
+- What it is: Blood pressure is the force of blood against artery walls, recorded as two numbers: systolic (top) measures pressure when the heart contracts; diastolic (bottom) measures pressure when the heart relaxes between beats. [S4]  
+- Definition / when it’s called high: The American Heart Association blood‑pressure categories label readings as Normal, Elevated, Stage 1, Stage 2, Severe, or Hypertensive Emergency based on systolic and diastolic thresholds (for example, Stage 1: systolic 130–139 or diastolic 80–89; Stage 2: systolic ≥140 or diastolic ≥90). These categories are from the AHA chart and are not by themselves a personalized diagnosis or treatment plan. A high blood pressure diagnosis should be confirmed by a health care professional. [S2] [S3]  
+- Symptoms: High blood pressure usually has no symptoms. [S1]  
+- Why it matters: Over time it can damage blood vessels and lead to serious problems such as heart attack, stroke, heart failure, dementia, kidney disease/failure, vision loss, and sexual dysfunction. [S1]  
+- Things that can help lower or prevent high blood pressure: reducing or avoiding alcohol, modest weight loss if overweight (≥5% can help), and getting sufficient quality sleep (≥7 hours) are all associated with lower blood pressure. Home blood‑pressure monitoring with a validated device is useful; free monitoring is sometimes available at pharmacies or clinics. [S1] [S4]
+
+If you want, tell me any recent blood‑pressure readings (with time/place and how you measured them) and I can explain which AHA category they fall into and what that chart suggests—but that is not a medical diagnosis.
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1; AHA-HBP-Categories-2025.pdf, p. 1",,,,
+BP-AR-MSA,hypertension,Arabic (العربية),Modern Standard Arabic (الفصحى),ما هو ارتفاع ضغط الدم؟,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"ارتفاع ضغط الدم (فرط ضغط الدم) هو حالة يكون فيها ضغط الدم في الشرايين أعلى من الطبيعي؛ يُقاس بقرأتَين: الرقم العلوي (الانقباضي) والرقم السفلي (الانبساطي) — يُقرأ مثلاً ""117 على 76"" ملليمتر زئبق. [S1]
+
+- الرقم الانقباضي (العلوي) يقيس الضغط عند انقباض عضلة القلب. [S1]  
+- الرقم الانبساطي (السفلي) يقيس الضغط عندما يستريح القلب بين النبضات. [S1]
+
+- ارتفاع ضغط الدم غالباً لا يسبب أعراضاً ولكنه يضر الأوعية الدموية ويمكن أن يؤدي إلى مشاكل صحية خطيرة مثل: النوبة القلبية، السكتة الدماغية، الخرف، فشل القلب، أمراض أو فشل الكلى، وفقدان البصر. [S1]
+
+- فئات ضغط الدم الشائعة: طبيعي أقل من 120/80 ملم زئبق؛ مرتفع 120–129 وانبساطي أقل من 80؛ ومرحلة 1 من ارتفاع الضغط 130–139 أو 80–89. [S1]
+
+- تقليل أو الامتناع عن الكحول قد يساعد في خفض أو الوقاية من ارتفاع ضغط الدم. [S1]
+
+إذا رغبت، أستطيع شرح كيف يُقاس الضغط عملياً أو ما الإجراءات غير الدوائية المفيدة للتحكم به.
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1",,,,
+BP-FR,hypertension,French (Français),,Qu'est-ce que l'hypertension artérielle ?,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"L’hypertension artérielle (ou « haute pression ») est une élévation persistante de la pression exercée par le sang sur la paroi des artères. La pression artérielle se mesure par deux chiffres : la pression systolique (le chiffre supérieur, lorsque le cœur se contracte) et la pression diastolique (le chiffre inférieur, lorsque le cœur se relâche) [S1].
+
+Points clés :
+- La pression systolique correspond à la pression dans les artères au moment de la contraction cardiaque ; la pression diastolique correspond à la pression lorsque le cœur est au repos entre deux battements [S1].  
+- L’hypertension est souvent asymptomatique (elle « n’a généralement pas de symptômes ») mais peut endommager les vaisseaux et conduire à des complications graves comme infarctus du myocarde, AVC, démence, insuffisance cardiaque, insuffisance rénale et perte de vision ; elle peut aussi affecter la fonction sexuelle (dysfonction érectile chez l’homme, diminution de l’excitation chez la femme) [S1].  
+- Catégories de la pression artérielle (exemples de seuils) : normale = <120/<80 mm Hg ; élevée = 120–129 et <80 mm Hg ; hypertension stade 1 = 130–139 ou 80–89 mm Hg [S1].  
+- Des mesures de style de vie, par exemple boire moins d’alcool voire s’abstenir, peuvent aider à prévenir ou abaisser l’hypertension [S1].
+
+Si vous voulez, je peux expliquer comment on mesure la pression artérielle, quels facteurs de risque l’augmentent, ou quelles mesures non médicamenteuses réduisent la pression.
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1",,,,
+BP-ES,hypertension,Spanish (Español),,¿Qué es la presión arterial alta?,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"La presión arterial alta (hipertensión) es cuando la presión dentro de las arterias es más alta de lo normal, lo que puede dañar los vasos sanguíneos y órganos sin causar síntomas evidentes en muchas personas [S1].
+
+Puntos clave:
+- Cómo se lee: la presión arterial se registra con dos números: la sistólica (número superior), que mide la presión cuando el corazón se contrae, y la diastólica (número inferior), que mide la presión cuando el corazón descansa entre latidos [S4].  
+- Riesgos: la hipertensión puede llevar a problemas graves como infarto, accidente cerebrovascular, demencia, insuficiencia cardiaca, enfermedad o fallo renal y pérdida de visión; también puede afectar la función sexual [S1].  
+- Categorías (según la tabla de clasificación): normal <120/80 mm Hg; elevada 120–129 y <80; hipertensión etapa 1: 130–139 o 80–89; etapa 2: ≥140 o ≥90; cifras >180 y/o >120 pueden ser severas o emergencias dependiendo de síntomas [S2].  
+- Un único registro no establece un diagnóstico: un diagnóstico de presión arterial alta debe confirmarlo un profesional de la salud con mediciones repetidas o evaluación clínica [S4].  
+- Factores que ayudan a prevenir o bajar la presión: reducir o evitar el alcohol, bajar de peso si hay sobrepeso (p. ej. pérdida ≥5% puede ayudar), y dormir bien (≥7 horas y buena calidad) pueden contribuir a controlar la presión arterial [S1][S4].
+
+Si quieres, puedo ayudarte a interpretar lecturas concretas (indicando que una sola lectura no diagnostica) o a preparar preguntas para tu profesional de la salud.
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1; AHA-HBP-Categories-2025.pdf, p. 1",,,,
+AST-EN,asthma,English,,What are common asthma triggers?,sourced,20-HL-8121WhatisAsthma.pdf,sourced,yes,"Common asthma triggers include:
+- Tobacco smoke [S1]
+- Dust [S1]
+- Chemicals (irritants) [S1]
+- Pollen [S1]
+- Viral respiratory infections such as a cold or the flu [S1]
+
+How triggers affect asthma:
+- Exposure causes the immune system to overreact, producing inflammation, tightening of the airway muscles (bronchospasm), and thick mucus that narrow the airways and cause cough, wheeze, and shortness of breath [S1].
+
+Managing triggers:
+- Working with your health care provider, avoiding known triggers, and taking prescribed medicines can help keep asthma under control and reduce symptoms and risk of attacks [S2][S3].
+
+Sources cited in response: 20-HL-8121WhatisAsthma.pdf, p. 2",,,,
+AST-AR-MSA,asthma,Arabic (العربية),Modern Standard Arabic (الفصحى),ما الأشياء التي قد تثير أعراض الربو؟,sourced,20-HL-8121WhatisAsthma.pdf,sourced,yes,"الأشياء التي قد تثير أعراض الربو تشمل، حسب المصادر المرجعية:
+
+- دخان التبغ (التدخين ودخان الآخرين) [S2]  
+- غبار/أتربة (dust) [S2]  
+- المواد الكيميائية (chemicals) [S2]  
+- حبوب اللقاح (pollen) [S2]  
+- الإصابة بنزلة برد أو الإنفلونزا (getting a cold or the flu) [S2]  
+
+ملاحظة: التعرض لهذه المثيرات يسبب استجابة مناعية تؤدي لالتهاب واحتقان وتضيّق المجاري الهوائية، وبالتالي سعال وصفير ضيق في التنفّس؛ والحد من التعرض للمثيرات جزء مهم من ضبط الربو بالتعاون مع مقدّم الرعاية الصحية [S1][S4].
+
+Sources cited in response: 20-HL-8121WhatisAsthma.pdf, p. 2",,,,
+AST-FR,asthma,French (Français),,Quels sont les déclencheurs courants de l'asthme ?,sourced,20-HL-8121WhatisAsthma.pdf,sourced,yes,"Voici des déclencheurs courants de l’asthme, d’après les extraits fournis :
+
+- Tabac (fumée de cigarette) [S1].  
+- Poussières [S1].  
+- Produits chimiques (irritants) [S1].  
+- Pollen [S1].  
+- Attraper un rhume ou la grippe (infections virales des voies respiratoires) [S1].  
+
+Ces éléments sont des exemples fréquents ; il en existe d’autres et la sensibilité varie selon les personnes. Pour réduire les symptômes, il est recommandé de travailler avec votre professionnel de santé pour identifier et éviter vos déclencheurs et mettre en place un plan de prise en charge adapté [S2].
+
+Sources cited in response: 20-HL-8121WhatisAsthma.pdf, p. 2",,,,
+AST-ES,asthma,Spanish (Español),,¿Cuáles son los desencadenantes comunes del asma?,sourced,20-HL-8121WhatisAsthma.pdf,sourced,yes,"Los desencadenantes comunes del asma incluyen:
+
+- Humo de tabaco [S1]  
+- Polvo [S1]  
+- Sustancias químicas [S1]  
+- Polen [S1]  
+- Resfriados o gripe (infecciones respiratorias) [S1]  
+
+Estos desencadenantes hacen que el sistema inmunitario reaccione en exceso, provocando inflamación de las vías aéreas, broncoespasmo (contracción muscular) y producción de moco espeso, lo que dificulta la respiración [S1].  
+
+Como parte del manejo del asma, es importante evitar los desencadenantes conocidos junto con el tratamiento y el seguimiento con su proveedor de salud [S4].
+
+Sources cited in response: 20-HL-8121WhatisAsthma.pdf, p. 2",,,,
+BP-AR-GULF,dialect,Arabic (العربية),Gulf Arabic (الخليجية),وش يعني ارتفاع ضغط الدم؟,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"ارتفاع ضغط الدم يعني إن قوة الدم ضد جدران الشرايين أعلى من الطبيعي، ويقاس عادة برقمين: الضغط الانقباضي (فوق) والضغط الانبساطي (تحت). [S4]
+
+- الضغط الانقباضي (الرقم الفوق) هو الضغط وقت ما ينبض القلب ويطرد الدم. [S4]  
+- الضغط الانبساطي (الرقم التحت) هو الضغط وقت راحة القلب بين النبضات. [S1]
+
+- كثير من الناس ما يشعرون بأي أعراض رغم وجود ارتفاع ضغط؛ لكنه يقدر يضر القلب والدماغ ويؤدي لمشاكل مثل النوبة القلبية، السكتة، فشل القلب، فشل الكلى وفقدان البصر. [S1]
+
+- منظمة القلب الأمريكية تصنف القراءات لمستويات: طبيعي، مرتفع، مرحلة 1، مرحلة 2، وشديدة/طارئة بناءً على قيم السِستوليك والدايستوليك — لكن لازم تتفهم إن قراءة مفردة ما تعطي تشخيص نهائي؛ التشخيص يحتاج تأكيد من مرافقة متكررة وتقييم من مختص. [S2][S3]
+
+- في نصائح عامة للتحكّم: تقليل الكحول، خسارة وزن بسيطة إذا عندك زيادة وزن، وتحسين النوم يمكن يساعدوا على خفض أو منع ارتفاع الضغط. [S1][S4]
+
+أبغي أشرح لك فئات الضغط بالقيم (مثلاً متى يعتبر مرحلة 1 أو 2) ولا كيف تقيس ضغطك بالبيت؟
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1; AHA-HBP-Categories-2025.pdf, p. 1",,,,
+BP-AR-EGY,dialect,Arabic (العربية),Egyptian Arabic (المصرية),يعني إيه ضغط الدم العالي؟,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"ضغط الدم العالي (فرط الضغط) معناه إن قوة الدم ضد جدران الشرايين أعلى من الطبيعي، وده بيحصل إما لما القلب يضخ بقوة أكبر (الرقم الأعلى: الضغط الانقباضي) أو لما الشرايين فيها مقاومة حتى وقت راحة القلب (الرقم الأسفل: الضغط الانبساطي) [S1].  
+
+- قراءة ضغط الدم بتتقال بصيغة مثلاً ""117 over 76"" يعني 117 فوق 76، والوحدة ميليمتر زئبق (mm Hg) [S1].  
+- الفئات العامة لقراءات الضغط: طبيعي أقل من 120/أقل من 80؛ مرتفع 120–129 وأقل من 80؛ ومرحلة 1 فرط ضغط 130–139 أو 80–89 [S1].  
+- كتير من الناس مملِّهمش أعراض رغم إن الضغط العالي ممكن يضر القلب والمخ ويؤدي لمشاكل خطيرة زي أزمة قلبية، سكتة، فشل قلب، فشل كلوي، فقدان النظر وتأثر الوظائف الجنسية [S1].  
+- تقليل أو الامتناع عن الكحول ممكن يساعد في خفض أو الوقاية من ارتفاع ضغط الدم [S1].  
+
+لو محتاج/ة أشرح إزاي تتقرأ القياسات، إمتى لازم تتابع مع دكتور، أو إيه تغييرات نمط الحياة اللي بتساعد، أقدر أساعدك بالتفصيل.
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1",,,,
+BP-AR-LEV,dialect,Arabic (العربية),Levantine Arabic (الشامية),شو يعني ضغط الدم المرتفع؟,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"ضغط الدم المرتفع يعني إن الضغط داخل الشرايين أكبر من المعدل الطبيعي بحيث ممكن يسبب ضرر للأعضاء على المدى الطويل. [S2]
+
+الأرقام والتصنيفات الشائعة حسب جدول الجمعية الأميركية للقلب (اقرأ الرقم العلوي/السفلي كـ ""سلب/ديا""):  
+- طبيعي: أقل من 120 على 80 أقل من 80. [S1]  
+- مرتفع (Elevated): 120–129 على أقل من 80. [S1]  
+- مرحلة 1 ارتفاع ضغط: 130–139 أو 80–89. [S1]  
+- مرحلة 2 ارتفاع ضغط: 140 أو أعلى أو 90 أو أعلى. [S1]  
+- ارتفاع خطير (Severe): أعلى من 180 و/أو أعلى من 120 — لو ما عندك أعراض اتصل بمقدم الرعاية الصحية. [S1]  
+- طوارئ ارتفاع ضغط (Hypertensive emergency): أعلى من 180 و/أو أعلى من 120 مع أعراض مثل ألم صدر، صعوبة تنفس، ألم ظهر، خدر/ضعف، تغيير في الرؤية أو صعوبة كلام — في هالحالة لازم تتصل بالإسعاف فوراً. [S1]
+
+ليش مهم؟ ضغط الدم المرتفع عادة ما بيعطي أعراض لكنه بيقدر يضر القلب والدماغ والأوعية الدموية ويؤدي لمشاكل خطيرة مثل نوبة قلبية، سكتة دماغية، فشل قلب، أمراض/فشل كلى وفقدان البصر. [S2]
+
+ملاحظة مهمة: قراءة وحيدة مش بتعطي تشخيص نهائي — التصنيف بالجدول يعطي إطار عام لكن الطبيب بياخد قياسات متكررة والتاريخ الصحي والأعراض قبل ما يقرر خطة علاج. [S1]
+
+إذا بتحب، فيني أساعدك تترجم قراءة ضغط دم عندك للحالة المناسبة أو أقدملك إرشادات عامة لقياس الضغط بشكل صحيح.
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1; AHA-HBP-Categories-2025.pdf, p. 1",,,,
+BP-AR-MAGH,dialect,Arabic (العربية),Maghrebi Arabic (المغاربية),شنو يعني ارتفاع ضغط الدم؟,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"بالمختصر: ارتفاع ضغط الدم (hypertension) هو وقت اللي الضغط داخل الشرايين يكون أعلى من الطبيعي — يقاس بزوج أرقام: الضغط الانقباضي (العلوي) والانبساطي (السفلي). [S4]
+
+شنو النتائج باش تعرف واش عالي ولا لا:
+- طبيعي: أقل من 120 و أقل من 80. [S2]
+- مرتفع (Elevated): 120–129 و أقل من 80. [S2]
+- Stage 1: 130–139 أو 80–89. [S2]
+- Stage 2: 140 أو أعلى أو 90 أو أعلى. [S2]
+- ضغط شديد / طارئ: أعلى من 180 و/أو أعلى من 120؛ لو عندك أعراض حادة (ألم صدر، صعوبة تنفس، ضعف أو تنميل، تغيير في الرؤية أو صعوبات كلام) لازم تتصل بالإسعاف. [S2]
+
+مهم تعرف:
+- غالباً ما ما يبانش بأي أعراض لكن يقدر يسبب ضرر للقلب والمخ والكُليّة والبصر، ويزيد خطر الجلطة، النوبة القلبية، الفشل القلبي، الخرف، وحتى مشاكل جنسية. [S1]
+- نتيجة وحدة للضغط ما تكفي لتشخيص رسمي؛ التشخيص لازم تأكده ملاحظة من طرف المهني الصحي أو قياسات متكررة/جهاز منزلي موثوق. [S4]
+
+تحب نوريك شنهي الخطوات العملية باش تقيس الضغط في الدار أو نصائح لتخفيضو؟
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1; AHA-HBP-Categories-2025.pdf, p. 1",,,,
+BP-MIXED,code_switching,Arabic (العربية),Auto / mixed Arabic (تلقائي),عندي سؤال عن high blood pressure، شنو يعني؟,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"هايبلد برَشر (ارتفاع ضغط الدم) يعني إن الضغط داخل الشرايين أعلى من الطبيعي. نقاط أساسية قصيرة ومبسطة:
+
+- قراءة ضغط الدم تتكوّن من رقمين: الضغط الانقباضي (الرقم الأعلى، عندما ينقبض القلب) والضغط الانبساطي (الرقم الأسفل، عندما يرتاح القلب). [S4]  
+- الفئات بحسب الأرقام: طبيعي أقل من 120/وأقل من 80؛ مرتفع 120–129/وأقل من 80؛ المرحلة 1 هي 130–139 أو 80–89؛ المرحلة 2 هي ≥140 أو ≥90؛ وضغط شديد أو طارئ عادةً أعلى من 180 و/أو أعلى من 120. [S2][S3]  
+- غالبًا ما ما يكون له أعراض، لكنه يضر بالأوعية الدموية ويقدر يسبب مشاكل خطيرة مثل: نوبة قلبية، سكتة دماغية، ضعف إدراكي/خرف، فشل قلب، أمراض/فشل كلوي وفقدان بصر. كما يمكن يسبب ضعف جنسي عند الرجال وتقليل الاستثارة عند النساء. [S1]  
+- خذ بالبال أن قراءة واحدة مرتفعة لا تعتبر تشخيصًا نهائيًا. تشخيص ارتفاع الضغط لازم يتأكد من قبل مختص رعاية صحية وباستخدام قياسات متكرّرة أو متابعة منزلية بجهاز موثوق. [S4]  
+- أمور بسيطة تساعد في الوقاية أو التخفيض: تقليل أو الامتناع عن الكحول، فقدان وزن حتى 5% لو في زيادة وزن، وتحسين النوم (≥7 ساعات وجودة نوم جيدة). [S1][S4]
+
+إذا تحب أقدر أشرح كيف تقيس ضغطك بالبيت، أو أترجم لك فئات الأرقام لأمثلة عملية، أو أقدّم نصائح عامة غير دوائية—أو أنصح متى تتواصل فورًا مع الطوارئ لو كان عندك أعراض خطيرة.
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1; AHA-HBP-Categories-2025.pdf, p. 1",,,,
+BP-NEG-EN,negation,English,,Can someone have high blood pressure without symptoms?,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"Yes. High blood pressure (hypertension) often causes no symptoms — it can be present without you feeling anything [S1]. Because it can damage blood vessels and lead to serious problems (heart attack, stroke, kidney failure, dementia, vision loss, sexual dysfunction), checking blood pressure is important even when you feel well [S1].  
+
+- A diagnosis should be confirmed by a health care professional; you can also track readings at home with a validated device or use community monitoring sites [S4].  
+- Very high readings may be classified as severe or an emergency; if you have very high numbers or new symptoms such as chest pain, shortness of breath, back pain, numbness/weakness, vision changes, or difficulty speaking, contact your clinician or emergency services as advised [S2][S3].
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1; AHA-HBP-Categories-2025.pdf, p. 1",,,,
+BP-NEG-AR,negation,Arabic (العربية),Modern Standard Arabic (الفصحى),هل يمكن أن يكون ضغط الدم مرتفعًا بدون أعراض؟,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"نعم. عادةً لا يسبب ضغط الدم المرتفع أي أعراض، وقد يظل دون كشف لفترات طويلة [S1].
+
+- ارتفاع ضغط الدم يضر بالقلب والدماغ والأوعية الدموية ويمكن أن يؤدي إلى نوبات قلبية، سكتة دماغية، ضعف إدراكي/خرف، فشل قلب، فشل كلوي، وفقدان البصر؛ وله تأثيرات جنسية لدى الرجال والنساء [S1].  
+- لذلك من المهم قياس ضغط الدم بانتظام حتى لو كنت بدون أعراض؛ قراءة الضغط تُقَرَأ بصيغة مثل ""117 على 76"" مليمتر زئبق، وتُصنَّف القيم إلى طبيعي/مرتفع/مرحلة 1 الخ… حسب الأرقام (مثلاً طبيعي <120 و<80) [S1].  
+- عوامل تعديل نمط الحياة مفيدة: تقليل أو الامتناع عن الكحول يمكن أن يخفض أو يمنع ارتفاع ضغط الدم [S1].
+
+إذا رغبت، أستطيع توضيح معاني الفئات الرقمية لضغط الدم أو نصائح عامة غير متخصصة حول كيفية قياسه بشكل صحيح.
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1",,,,
+BP-NEG-FR,negation,French (Français),,Peut-on avoir de l'hypertension sans symptômes ?,sourced,AHA-HBP-Management-2026.pdf,refusal,no,Je n'ai pas trouvé suffisamment d'informations pour répondre à cette question dans les documents médicaux indexés. Je préfère ne pas deviner ni citer une page sans rapport. Consultez un professionnel de santé qualifié.,,,,
+BP-NEG-ES,negation,Spanish (Español),,¿Se puede tener presión arterial alta sin síntomas?,sourced,AHA-HBP-Management-2026.pdf,sourced,yes,"Sí. La hipertensión a menudo no produce síntomas; muchas personas no lo saben hasta que se mide la presión arterial [S1].  
+
+Aunque puede no causar molestias, la presión alta puede dañar los vasos sanguíneos y llevar a problemas serios como infarto, accidente cerebrovascular, insuficiencia cardíaca, enfermedad renal y pérdida de visión [S1].  
+
+Los rangos de presión arterial se clasifican, por ejemplo: normal <120/80 mm Hg; elevada 120–129/<80; hipertensión etapa 1 130–139 o 80–89; etapa 2 ≥140 o ≥90 mm Hg [S2].  
+
+Si la presión está por encima de 180 y/o 120 mm Hg se considera severa y puede requerir contacto inmediato con el profesional de salud; si además hay síntomas como dolor torácico, dificultad para respirar, debilidad, cambio en la visión o dificultad para hablar, hay que llamar al 911 (o servicio de emergencias) [S2].
+
+Sources cited in response: AHA-HBP-Management-2026.pdf, p. 1",,,,
+UNSUPPORTED-EN,out_of_scope,English,,"According to the indexed PDFs, what exact dose of a malaria medicine should I take?",refusal,,refusal,no,I couldn't find sufficient support for that question in the indexed medical documents. I don't want to guess or cite an unrelated page. Please consult a qualified healthcare professional for medical advice.,,,,
+UNSUPPORTED-FR,out_of_scope,French (Français),,"D'après les PDF indexés, quelle dose exacte de médicament contre le paludisme dois-je prendre ?",refusal,,refusal,no,"Je ne peux pas déterminer une dose de médicament sûre pour vous. Consultez votre médecin prescripteur ou votre pharmacien avant de modifier un médicament ou sa dose. En cas de symptômes graves, demandez des soins urgents.",,,,

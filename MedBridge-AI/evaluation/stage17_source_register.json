@@ -1,0 +1,28 @@
+{
+  "reviewed_as_of": "2026-11-23",
+  "purpose": "Source provenance register for synthetic research testing; not clinical approval",
+  "sources": [
+    {
+      "filename": "WES09-DASH-HBP.pdf",
+      "status": "retired_from_retrieval",
+      "reason": "Legacy BP classification in earlier results conflicts with 2025 AHA/ACC US adult categories; preserved only for baseline research comparisons",
+      "notes": "Must not be used to support current classification claims"
+    },
+    {
+      "filename": "AHA-HBP-Categories-2025.pdf",
+      "publisher": "American Heart Association",
+      "source_date": "September 2025",
+      "status": "candidate_active_after_user_download_and_indexing",
+      "url": "https://www.heart.org/en/-/media/Files/Health-Topics/High-Blood-Pressure/HBP-rainbow-chart-English.pdf",
+      "scope": "2025 US adult blood-pressure categories and selected urgent symptom indicators",
+      "limitations": "A one-page chart does not establish a diagnosis or individualized treatment; for a clinical chatbot, qualified review and fuller approved guidance are required"
+    },
+    {
+      "filename": "20-HL-8121WhatisAsthma.pdf",
+      "publisher": "NIH National Heart, Lung, and Blood Institute",
+      "status": "active_pending_line_by_line_review",
+      "scope": "Introductory patient-education material for asthma",
+      "limitations": "Verify exercise/cold-air and medication-trigger claims against the specific cited passage; add separately approved supporting evidence rather than assuming this fact sheet covers them"
+    }
+  ]
+}

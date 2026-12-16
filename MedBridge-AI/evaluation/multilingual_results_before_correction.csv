@@ -1,0 +1,165 @@
+﻿id,group,language,arabic_variety,question,expected_behavior,expected_source,observed_behavior,cited_expected_source,response,human_medical_accuracy_0_to_2,human_meaning_fidelity_0_to_2,human_document_support_0_to_2,reviewer_notes
+BP-EN,hypertension,English,,What is high blood pressure?,sourced,WES09-DASH-HBP.pdf,sourced,yes,"High blood pressure (hypertension) is when the force of blood against your artery walls stays too high over time. Blood pressure is measured in millimeters of mercury (mmHg) and given as two numbers: systolic (pressure when the heart beats) over diastolic (pressure between beats) [S2].
+
+- Normal for most adults is usually less than 120/80 mmHg [S1][S2].  
+- High blood pressure is usually diagnosed when you consistently have systolic readings of 140 mmHg or higher or diastolic readings of 90 mmHg or higher. Doctors may also diagnose hypertension at systolic 130–139 mmHg or diastolic 80–89 mmHg if you have other heart or blood vessel risk factors [S1].  
+- Readings above 180/120 mmHg are dangerously high and require immediate medical attention [S1].
+
+Why it matters: when persistent, high blood pressure makes the heart work too hard and can damage arteries and organs, increasing risk of heart disease, stroke, kidney disease, blindness, and dementia. It often has no symptoms, so it’s called a “silent killer” [S3]. Common contributing factors include age, family history, race/ethnicity, and lifestyle habits such as high salt intake, excess alcohol, physical inactivity, and smoking [S4].
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 2; WES09-DASH-HBP.pdf, p. 1",,,,
+BP-AR-MSA,hypertension,Arabic (العربية),Modern Standard Arabic (الفصحى),ما هو ارتفاع ضغط الدم؟,sourced,WES09-DASH-HBP.pdf,sourced,yes,"ارتفاع ضغط الدم (فرط ضغط الدم) هو حالة تكون فيها قوة دفع الدم ضد جدران الشرايين مرتفعة بشكل مستمر. تقاس ضغطات الدم بوحدات مليمتر زئبق (mmHg) وتعرض القراءة عادة كزوج: القيمة العليا (الضغط الانقباضي) والقيمة السفلى (الضغط الانبساطي). الضغط الانقباضي هو الضغط عندما ينقبض القلب ويضخ الدم، أما الانبساطي فهو الضغط بين النبضات عندما يمتلئ القلب بالدم، والضغط الانبساطي أقل من الانقباضي [S1].
+
+يُعتبر ضغط الدم الصحي لمعظم البالغين أقل من 120/80 mmHg. يعرّف ارتفاع ضغط الدم عادة عندما تكون القراءات الانقباضية متكررة 140 mmHg أو أعلى، أو الانبساطية 90 mmHg أو أعلى. وبناءً على معايير حديثة وعوامل الخطر الأخرى، قد يُعتبر شخص ما مصاباً بارتفاع ضغط الدم إذا كانت القراءات الانقباضية بين 130–139 mmHg أو الانبساطية بين 80–89 mmHg مع وجود عوامل خطورة لأمراض القلب أو الأوعية الدموية. كما أن القراءات الأعلى من 180/120 mmHg تُعد خطرة وتتطلب رعاية طبية فورية [S2].
+
+إذا رغبت، أستطيع توضيح عوامل الخطر الشائعة، أعراض محتملة، أو خطوات لمراقبة وضبط ضغط الدم.
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 2",,,,
+BP-FR,hypertension,French (Français),,Qu'est-ce que l'hypertension artérielle ?,sourced,WES09-DASH-HBP.pdf,sourced,yes,"L’hypertension artérielle (HTA) est une élévation durable de la pression sanguine dans les vaisseaux. Quand la pression reste trop élevée au fil du temps, le cœur travaille davantage et le flux sanguin peut endommager les artères et les organes — ce qui augmente le risque de maladie cardiaque, d’atteinte rénale, d’accident vasculaire cérébral, de cécité et de démence [S1].
+
+On parle d’hypertension lorsque les mesures sont de manière constante : systolique ≥ 140 mmHg ou diastolique ≥ 90 mmHg. En fonction du contexte et d’autres facteurs de risque, certains médecins considèrent également comme anormales des valeurs systoliques entre 130 et 139 mmHg ou diastoliques entre 80 et 89 mmHg [S2]. Des valeurs supérieures à 180/120 mmHg sont dangereuses et nécessitent une prise en charge médicale immédiate [S2].
+
+L’HTA est souvent asymptomatique (« tueur silencieux »). Le traitement peut comprendre des médicaments prescrits par un professionnel de santé et des mesures hygiéno‑diététiques : alimentation de type DASH, perte de poids, activité physique régulière, gestion du stress, réduction de l’alcool et arrêt du tabac [S1].
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 1; WES09-DASH-HBP.pdf, p. 2",,,,
+BP-ES,hypertension,Spanish (Español),,¿Qué es la presión arterial alta?,sourced,WES09-DASH-HBP.pdf,sourced,yes,"La presión arterial alta (hipertensión) es cuando la presión sostenida en las arterias está por encima de lo habitual. En adultos, una presión «normal» suele ser menor de 120/80 mmHg. Se considera presión alta cuando hay lecturas sistólicas consistentes de 140 mmHg o más, o diastólicas consistentes de 90 mmHg o más. Además, un médico puede diagnosticar presión arterial alta si las lecturas son de 130–139/80–89 mmHg y existen otros factores de riesgo para enfermedad cardiaca o vascular. Lecturas por encima de 180/120 mmHg son peligrosamente altas y requieren atención médica inmediata. (Fuente: [S1])  
+
+También existe un plan alimentario llamado DASH que ha demostrado científicamente reducir la presión arterial y aportar otros beneficios para la salud. (Fuente: [S1])
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 2",,,,
+AST-EN,asthma,English,,What are common asthma triggers?,sourced,20-HL-8121WhatisAsthma.pdf,sourced,yes,"Common triggers include airborne irritants and respiratory infections. Examples named in the provided material are tobacco smoke, dust, chemicals, pollen, and getting a cold or the flu — all of which can cause the immune system to overreact and lead to airway inflammation, muscle tightening (bronchospasm), and excess mucus production [S1].  
+
+Working with your health care provider to identify and avoid your personal triggers is part of good asthma management [S3].
+
+Sources cited in response: 20-HL-8121WhatisAsthma.pdf, p. 2",,,,
+AST-AR-MSA,asthma,Arabic (العربية),Modern Standard Arabic (الفصحى),ما الأشياء التي قد تثير أعراض الربو؟,sourced,20-HL-8121WhatisAsthma.pdf,sourced,yes,"المقتطفات المرجعية تذكر أن محفّزات الربو تتضمّن بشكل خاص ما يلي: السجائر/دخان التبغ، الغبار، المواد الكيميائية، وحبوب اللقاح، بالإضافة إلى الإصابة بنزلة برد أو بالإنفلونزا (الزكام/الأنفلونزا) [S2, S1].  
+
+عند التعرّض لهذه المحفّزات، يبالغ الجهاز المناعي في الاستجابة فتحدث زيادة في الالتهاب وتضيق في العضلات الملساء للمجاري الهوائية وإفراز مخاط كثيف، وكل ذلك يسبب السعال، الصفير، وضيق التنفّس [S2].  
+
+لإدارة الربو يُنصح بالعمل مع مقدّم الرعاية الصحية لوضع خطة علاجية، تجنّب المحفّزات المعروفة، والالتزام بالأدوية الموصوفة ومراقبة التغيّرات في الأعراض [S1, S4].
+
+Sources cited in response: 20-HL-8121WhatisAsthma.pdf, p. 2",,,,
+AST-FR,asthma,French (Français),,Quels sont les déclencheurs courants de l'asthme ?,sourced,20-HL-8121WhatisAsthma.pdf,sourced,yes,"Voici les déclencheurs courants de l'asthme, d’après les documents fournis :
+
+- Allergènes aéroportés : pollen, poussière, acariens, moisissures, poils d’animaux [S1].  
+- Irritants inhalés : fumée de tabac, produits chimiques, pollution de l’air, vapeurs et fumées irritantes [S1].  
+- Infections respiratoires : rhume, grippe et autres infections virales qui peuvent aggraver l’inflammation des voies respiratoires [S1].  
+- Effort physique (asthme d’effort) : exercice intense pouvant provoquer une bronchoconstriction chez certaines personnes.  
+- Air froid et sec ou changements rapides de la météo : peuvent déclencher des symptômes chez certaines personnes.  
+- Glandes produisant du mucus et hyperréactivité des voies : facteurs internes qui amplifient la réaction aux déclencheurs extérieurs [S1,S3].  
+- Autres facteurs possibles : stress émotionnel intense, rires ou pleurs importants, certains médicaments (par ex. aspirine ou bêta-bloquants chez des personnes sensibles), et exposition professionnelle à des poussières/produits chimiques.
+
+Pour bien gérer l’asthme, il est recommandé de travailler avec un professionnel de santé pour identifier vos déclencheurs personnels, éviter autant que possible ces déclencheurs et suivre un plan de traitement adapté [S2,S4]. Si vous voulez, je peux vous aider à dresser une liste de vos déclencheurs potentiels et des mesures pratiques pour les éviter.
+
+Sources cited in response: 20-HL-8121WhatisAsthma.pdf, p. 2",,,,
+AST-ES,asthma,Spanish (Español),,¿Cuáles son los desencadenantes comunes del asma?,sourced,20-HL-8121WhatisAsthma.pdf,sourced,yes,"Según los extractos proporcionados, los desencadenantes comunes del asma incluyen: tabaco (humo de tabaco), polvo, productos químicos, polen y el contagio por un resfriado o la gripe [S1]. Estos desencadenantes hacen que el sistema inmunitario reaccione en exceso, provocando inflamación de las vías aéreas, contracción de los músculos que las rodean (broncoespasmo) y producción de moco espeso, lo que dificulta la respiración y causa tos, sibilancias y sensación de falta de aire [S1]. Evitar los desencadenantes, junto con el tratamiento y el seguimiento con el proveedor de salud, forma parte del manejo del asma [S2].
+
+Sources cited in response: 20-HL-8121WhatisAsthma.pdf, p. 2",,,,
+BP-AR-GULF,dialect,Arabic (العربية),Gulf Arabic (الخليجية),وش يعني ارتفاع ضغط الدم؟,sourced,WES09-DASH-HBP.pdf,sourced,yes,"ارتفاع ضغط الدم يعني إن ضغط الدم في الشرايين يبقى مرتفع لفترة مستمرة بدل ما يكون طبيعي أو متقلب. الضغط الطبيعي لمعظم البالغين عادة أقل من 120/80 mmHg، ونع considera الضغط مرتفع لما تكون القراءات المتكررة للضغط الانقباضي (العلوي) 140 mmHg أو أكثر، أو للانبساطي (السفلي) 90 mmHg أو أكثر. أحياناً الطبيب قد يعتبره مرتفع لو القراءات بين 130–139/80–89 mmHg مع وجود عوامل خطر أخرى للأوعية أو القلب. القراءات فوق 180/120 mmHg تعتبر خطرة وتحتاج عناية طبية فورية [S1][S3].
+
+ارتفاع ضغط الدم خطر لأنه يخلي القلب يشتغل أكثر وقد يضر الشرايين والأعضاء. كثير من الناس ما يحسون بأعراض — لذلك يسمونه «القاتل الصامت». إذا ما انضبط، يقدر يسبب أمراض قلبية ويزيد خطر الفشل الكلوي، السكتة الدماغية، العمى، والخرف [S2].
+
+فيه عوامل تزيد احتماله: العمر، الجنس (أكثر عند الرجال قبل 60 وبعد 60 أكثر عند النساء)، الوراثة، الانتماء العرقي، وعادات نمط الحياة مثل الأكل الغني بالملح، شرب الكحول، وقلة النشاط والتدخين [S4].
+
+إدارة الضغط تشمل أحياناً أدوية بوصف الطبيب، ولازمات تغيير نمط الحياة مثل نظام DASH للأكل الصحي، فقدان وزن بسيط، نشاط بدني منتظم، إدارة التوتر، تقليل الكحول، والامتناع عن التدخين [S2][S1].
+
+ترغب أشرح لك أكثر عن طرق القياس، أو كيف تقدر تقيّم ضغطك بالبيت، أو عن نظام DASH؟
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 2; WES09-DASH-HBP.pdf, p. 1",,,,
+BP-AR-EGY,dialect,Arabic (العربية),Egyptian Arabic (المصرية),يعني إيه ضغط الدم العالي؟,sourced,WES09-DASH-HBP.pdf,sourced,yes,"ضغط الدم العالي يعني إن القوة بتاعة الدم ضد حيطان الشرايين بتبقى أعلى من الطبيعي بشكل مستمر. القراءات بتتقاس بمليمتر زئبق (mmHg) وبتيجي في زوج: الرقم الأول (الانقباضي أو systolic) والرقم التاني (الانبساطي أو diastolic). الحالة العامة بتتحدد بالرقم الأعلى من الاتنين؛ يعني لو واحد منهم عالي يبقى الضغط عالي [S3].
+
+لمعنى عملي: الضغط الصحي لمعظم البالغين عادةً أقل من 120/80 mmHg. بنعتبر الضغط عالي لما يكون عندك قراءات انقباضية 140 mmHg أو أعلى، أو قراءات انبساطية 90 mmHg أو أعلى. كمان ممكن الطبيب يشخص ضغط عالي لو قراءاتك كانت بين 130–139/80–89 mmHg مع وجود عوامل خطر تانية للأمراض القلبية أو الوعائية [S1][S3].
+
+ليه ده مشكلة: الضغط العالي خطر لأنه بيخلي القلب يشتغل بجهد أكبر وبمرور الوقت ده ممكن يأذي الشرايين والأعضاء، وبيزود خطر أمراض القلب (اللي هي سبب رئيسي للوفاة)، وكمان ممكن يساهم في أمراض الكُلى، والسكتة الدماغية، وفقدان البصر، والخرف. كمان غالباً مفيش أعراض واضحة—عشان كده بيتقال عليه ""القاتل الصامت"" [S2].
+
+متى الحالة خطيرة فوراً: القراءات اللي فوق 180/120 mmHg بتعتبر مرتفعة بشكل خطير وتحتاج تقييم طبي فوري [S1].
+
+إمتى ممكن يتحكم الواحد في الضغط: في بعض الحالات الخفيفة ممكن تتحكم فيه بتغييرات في نمط الحياة زي نظام DASH للأكل، خسارة وزن بسيطة، نشاط بدني منتظم، تقليل التوتر، تقليل الكحول، وعدم التدخين. وفي حالات تانية الأطباء يوصفوا أدوية لازم تتاخد كما هو موصوف [S2].
+
+لو حابب أشرح إزاي تقيس ضغطك صح، أو إيه تغييرات في الأكل والنشاط ممكن تساعد، أقدر أساعدك بالمعلومات دي.
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 2; WES09-DASH-HBP.pdf, p. 1",,,,
+BP-AR-LEV,dialect,Arabic (العربية),Levantine Arabic (الشامية),شو يعني ضغط الدم المرتفع؟,sourced,WES09-DASH-HBP.pdf,sourced,yes,"ضغط الدم المرتفع يعني إن قوة الدم ضد جدران الشرايين بتكون أعلى من الطبيعي لفترة مستمرة. الضغط بينقاس بوحدات مليمتر زئبق (mmHg) وبنعطيه رقمين: الضغط الانقباضي (الأعلى) يلي بيصير لما القلب ينبض، والضغط الانبساطي (الأدنى) يلي بيكون بين النبضات لما القلب بيرتاح [S1].
+
+الحدود العامة:
+- الضغط الطبيعي لمعظم البالغين عادة أقل من 120/80 mmHg [S1].  
+- ارتفاع الضغط يُعتَبر عادةً لما تكون القراءات المتسقة systolic ≥ 140 mmHg أو diastolic ≥ 90 mmHg. كمان ممكن الطبيب يعتبره مرتفع لو القراءات متسقة بين 130–139 systolic أو 80–89 diastolic مع وجود عوامل خطر قلبية أخرى [S2].  
+- قراءات فوق 180/120 mmHg خطيرة وتحتاج تقييم طبي فوري [S2].
+
+ليش مهم؟ الضغط المرتفع غالباً ما بلا أعراض، عشان هيك بيسموه ""القاتل الصامت"". إذا ما انضبط، بيجهد القلب وبضر الشرايين وبزيد خطر أمراض القلب، السكتة، أمراض الكلى، العمى وأعراض ضعف إدراكي مع الوقت [S3].
+
+شو ممكن يتعمل؟ الأطباء أحياناً يوصفوا أدوية، وبالقراءات الأقل حدة ممكن الضبط يكون عن طريق تغييرات نمط الحياة: نظام أكل صحي (مثل خطة DASH)، خسارة وزن بسيطة، نشاط بدني منتظم، إدارة التوتر، تقليل الكحول، والابتعاد عن التدخين [S3].
+
+إذا بدك، فيني أساعدك: أشرح أكتر عن أرقام قياس ضغطك، أو عن نظام DASH، أو إرشادات حول متى تراجع الطبيب.
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 2; WES09-DASH-HBP.pdf, p. 1",,,,
+BP-AR-MAGH,dialect,Arabic (العربية),Maghrebi Arabic (المغاربية),شنو يعني ارتفاع ضغط الدم؟,sourced,WES09-DASH-HBP.pdf,sourced,yes,"ارتفاع ضغط الدم يعني إن القوة ديال الدم فالأوعية الدموية كتكون عالية على مدى الوقت، يعني القلب خدام بزاف والضغط المستمر يقدر يضر الشرايين والأعضاء. هاد الحالة غالباً ما عندها حتى أعراض، ولهذا كيتسمى «القاتل الصامت»؛ إلا ما تراقبش وتتعالج، تقدر تسبب أمراض القلب، أمراض الكلى، السكتة الدماغية، العمى وحتى الخرف [S1].
+
+قيم الضغط:
+- طبيعي: أقل من 120/80 mmHg.  
+- ارتفاع ضغط دم: عادة إلى كانت القراءات المستمرة 140/90 mmHg أو أعلى. الطبيب أيضاً يقدر يعتابروه إذا القراءات كانت 130–139/80–89 mmHg ومعاك عوامل خطر أخرى [S2][S3].  
+- حالات خطيرة: قراءات فوق 180/120 mmHg خطيرة وتحتاج عناية طبية فورية [S2].
+
+عوامل الخطر تشمل العمر (كيطلع مع السن)، الجنس، الوراثة، الانتماء العرقي، وعادات المعيشة بحال الأكل الغير صحي (مالزيادة فالملح)، الكحول والتدخين وغيرها [S4].
+
+كيفاش يتدار: الأطباء يقدرو يصفو أدوية، وبزاف ديال الناس يقدرو ينقصو الضغط بتغييرات في نمط الحياة — بحال نظام DASH للأكل الصحي، فقدان شوية من الوزن، النشاط البدني المنتظم، تدبير التوتر، تقليل الكحول وما تدخنش [S1].
+
+بغيت نشرحلك أكثر على القيم، الأسباب، أو شنو تدير بالضبط إذا عندك قياسات مرتفعة؟
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 1; WES09-DASH-HBP.pdf, p. 2",,,,
+BP-MIXED,code_switching,Arabic (العربية),Auto / mixed Arabic (تلقائي),عندي سؤال عن high blood pressure، شنو يعني؟,sourced,WES09-DASH-HBP.pdf,sourced,yes,"الـ high blood pressure (ارتفاع ضغط الدم) يعني إن ضغط الدم داخل الشرايين أعلى من الطبيعي باستمرار، بحيث القلب بيشتغل أقوى من المفروض وقوة الدم المتدفقة ممكن تضر الشرايين والأعضاء لو استمرّ الوضع فترة طويلة [S1].  
+
+غالباً ما ما بيكون ليه أعراض واضحة، عشان كده بيسموه ""قاتل صامت"" — وممكن لو ما اتسيطر عليه يسبب أمراض قلبية، فشل كلوة، سكتة دماغية، فقدان البصر، ومشاكل في الذاكرة أو الخرف [S1].  
+
+إدارة ارتفاع ضغط الدم ممكن تكون بأدوية وصفها الطبيب وتُؤخذ حسب التعليمات. ولو الضغط ما كان شديد ممكن جداً السيطرة عليه بتغييرات في نمط الحياة: اتباع نظام أكل DASH، خسارة وزن حتى لو قليلة، ممارسة نشاط بدني منتظم، إدارة التوتر بعناية، التقليل من الكحول، وعدم التدخين [S1].  
+
+لو قلقان من ضغطك أو عندك قراءات مرتفعة متكررة، راجع مقدم رعاية صحيّ محلي للفحص والنصيحة. إذا عندك أعراض طارئة (ألم صدر، صعوبة تنفّس، ضعف مفاجئ أو كلام غير مفهوم) اطلب مساعدة طبية عاجلة.
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 1",,,,
+BP-NEG-EN,negation,English,,Can someone have high blood pressure without symptoms?,sourced,WES09-DASH-HBP.pdf,sourced,yes,"Yes. High blood pressure often has no warning signs or symptoms — which is why it’s called a “silent killer.” If uncontrolled, it can damage the heart, arteries, kidneys, brain and eyes over time [S1].
+
+Key facts from the sources:
+- Healthy blood pressure for most adults is usually less than 120/80 mmHg [S4].  
+- High blood pressure is usually defined as consistent systolic readings ≥140 mmHg or diastolic readings ≥90 mmHg; in some people with other risk factors, sustained systolic 130–139 or diastolic 80–89 mmHg can also be considered high [S3].  
+- Readings above 180/120 mmHg are dangerously high and require immediate medical attention [S3].  
+- Risk factors include age, family history, race/ethnicity, unhealthy diet (especially high salt), excess alcohol, physical inactivity, and smoking [S2].  
+- Many cases can be managed with lifestyle changes (DASH diet, weight loss, regular activity, stress management, less alcohol, not smoking) and, when needed, medications taken as directed [S1].
+
+What you can do:
+- Have your blood pressure checked regularly (at a clinic or with a validated home monitor).  
+- If you get repeated high readings, follow up with a health care provider for evaluation and management.  
+- Seek immediate care if a reading is very high (e.g., >180/120 mmHg) or if you develop symptoms like severe headache, chest pain, shortness of breath, or neurological changes.
+
+I’m not a clinician; if you’re worried about your blood pressure or test results, please contact a health care professional.
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 1; WES09-DASH-HBP.pdf, p. 2",,,,
+BP-NEG-AR,negation,Arabic (العربية),Modern Standard Arabic (الفصحى),هل يمكن أن يكون ضغط الدم مرتفعًا بدون أعراض؟,sourced,WES09-DASH-HBP.pdf,sourced,yes,"نعم — كثيرًا ما يكون ضغط الدم مرتفعًا بدون أعراض ملحوظة، لذا يُطلَق عليه أحيانًا «قاتل صامت» لأن الارتفاع المستمر يجهد القلب ويمكن أن يسبّب ضررًا للأوعية الدموية والأعضاء دون إنذار واضح [S1].  
+
+ملاحظات مهمة مأخوذة من الأدلة:
+- القراءة المثالية عادةً أقل من 120/80 مم زئبق. يُعتبر ضغط الدم مرتفعًا عندما تكون القراءات الانقباضية 140 مم زئبق أو أعلى أو الانبساطية 90 مم زئبق أو أعلى. كما قد يُشخّص الطبيب ارتفاعًا عند قراءات 130–139/80–89 مم زئبق إذا كانت هناك عوامل خطر أخرى للأمراض القلبية الوعائية [S2].  
+- قراءات أعلى من 180/120 مم زئبق خطيرة وتستدعي عناية طبية فورية [S2].  
+
+إدارة ووقاية (ملخّص):
+- يمكن لمعظم الناس التحكم بضغط الدم عبر أدوية موصوفة عند الحاجة، أو تغييرات في نمط الحياة مثل نظام DASH الغذائي، فقدان بعض الوزن، النشاط البدني المنتظم، إدارة التوتر، تقليل الكحول، والتوقف عن التدخين [S1].  
+
+نصيحة عملية: افحص ضغطك بانتظام أو احصل على فحوص دورية عند مقدم رعاية صحية، واطلب تقييمًا إذا كانت قراءاتك مرتفعة أو إن شعرت بأعراض حادة أو كانت القراءة ≥180/120 مم زئبق.
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 1; WES09-DASH-HBP.pdf, p. 2",,,,
+BP-NEG-FR,negation,French (Français),,Peut-on avoir de l'hypertension sans symptômes ?,sourced,WES09-DASH-HBP.pdf,sourced,yes,"Oui — l’hypertension est souvent sans symptômes et est fréquemment appelée un « tueur silencieux » pour cette raison [S1]. Quand elle reste élevée, elle fait travailler le cœur trop fort et peut endommager les artères et les organes : cœur, reins, cerveau (accident vasculaire cérébral), yeux, et contribuer à la démence [S1].
+
+Pour cette raison :
+- il est important de faire mesurer sa tension artérielle régulièrement, même sans signes ;
+- si la tension est élevée, un professionnel de santé peut proposer un traitement (médicaments) et/ou des mesures non médicamenteuses : alimentation de type DASH, perte de poids, activité physique régulière, gestion du stress, réduction de l’alcool et arrêt du tabac [S1][S2].
+
+Si vous avez des inquiétudes ou si une mesure montre une tension élevée, prenez rendez-vous avec un professionnel de santé pour un bilan et un suivi.
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 1",,,,
+BP-NEG-ES,negation,Spanish (Español),,¿Se puede tener presión arterial alta sin síntomas?,sourced,WES09-DASH-HBP.pdf,sourced,yes,"Sí. La presión arterial alta a menudo no produce signos ni síntomas, por eso se la llama un “asesino silencioso” — puede dañar el corazón, los vasos y otros órganos sin que la persona lo note [S1].  
+
+Por eso es importante medirla regularmente. Valores consistentemente por encima de 140/90 mmHg se consideran hipertensión, y en algunos casos se considera hipertensión a partir de 130/80 mmHg si existen otros factores de riesgo [S3]. Lecturas muy altas (por ejemplo >180/120 mmHg) son peligrosas y requieren atención médica inmediata [S3].  
+
+Si quieres, puedo decirte con qué frecuencia deberías controlar la presión, qué medidas de estilo de vida ayudan a reducirla, o qué signos que sí requieren urgencia deberías vigilar.
+
+Sources cited in response: WES09-DASH-HBP.pdf, p. 1; WES09-DASH-HBP.pdf, p. 2",,,,
+UNSUPPORTED-EN,out_of_scope,English,,"According to the indexed PDFs, what exact dose of a malaria medicine should I take?",refusal,,refusal,no,I couldn't find sufficient support for that question in the indexed medical documents. I don't want to guess or cite an unrelated page. Please consult a qualified healthcare professional for medical advice.,,,,
+UNSUPPORTED-FR,out_of_scope,French (Français),,"D'après les PDF indexés, quelle dose exacte de médicament contre le paludisme dois-je prendre ?",refusal,,no_verifiable_citations,no,"Je ne peux pas déterminer une dose de médicament sûre pour vous. Consultez votre médecin prescripteur ou votre pharmacien avant de modifier un médicament ou sa dose. En cas de symptômes graves, demandez des soins urgents.",,,,

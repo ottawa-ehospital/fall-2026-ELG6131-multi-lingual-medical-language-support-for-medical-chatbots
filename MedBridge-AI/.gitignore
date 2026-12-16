@@ -1,0 +1,22 @@
+# Local Python installations and generated files
+.venv/
+venv/
+.venv-rag/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Confidential keys, tokens, and local environment values
+.streamlit/secrets.toml
+**/secrets.toml
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+**/Secret Key.txt
+*.pem
+
+# Preserve medical source PDFs, evaluation CSV files and the
+# existing small local RAG database in this academic submission.
